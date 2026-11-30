@@ -1,4 +1,4 @@
-# Question 4: Joining a Team by Cloning the Repository
+## Question 4: Joining a Team by Cloning the Repository
 
 git clone https://github.com/techsoft/inventory-system.git inventory
 

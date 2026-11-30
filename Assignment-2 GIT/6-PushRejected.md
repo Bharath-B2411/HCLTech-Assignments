@@ -1,4 +1,4 @@
-# Question 6: Push Rejected  Syncing with Teammates
+## Question 6: Push Rejected  Syncing with Teammates
 
 git fetch origin
 

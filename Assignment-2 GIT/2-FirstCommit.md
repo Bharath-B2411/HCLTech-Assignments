@@ -1,8 +1,8 @@
-# Question 2: Configuring Identity and Making the First Commit
+## Question 2: Configuring Identity and Making the First Commit
 
-git config --global user.name "Bharath B"
+git config --global user.name "Arjun Kumar"
 
-git config --global user.email "bharathb200524@gmail.com"
+git config --global user.email "arjun@example.com"
 
 git add index.html style.css
 

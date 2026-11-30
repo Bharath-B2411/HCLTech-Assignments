@@ -1,4 +1,4 @@
-# Question 19: Merge or Rebase on a Shared Branch?
+## Question 19: Merge or Rebase on a Shared Branch?
 
 git fetch origin
 

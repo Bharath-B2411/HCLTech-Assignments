@@ -1,4 +1,4 @@
-# Question 14: Merging Parallel Work with a Merge Commit
+## Question 14: Merging Parallel Work with a Merge Commit
 
 git switch main
 

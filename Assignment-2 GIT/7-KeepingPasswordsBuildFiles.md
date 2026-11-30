@@ -1,13 +1,13 @@
-# Question 7: Keeping Passwords and Build Files Out of Git
+## Question 7: Keeping Passwords and Build Files Out of Git
 
-# gitignore
+### gitignore
 
 config.env
 build/
 *.log
 !audit.log
 
-# git command
+### git command
 
 git status
 

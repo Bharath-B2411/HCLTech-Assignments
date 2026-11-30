@@ -1,4 +1,4 @@
-# Question 12: Renaming and Cleaning Up Branches
+## Question 12: Renaming and Cleaning Up Branches
 
 git branch -m featur/login feature/login
 

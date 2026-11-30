@@ -1,4 +1,4 @@
-# Question 5: Publishing a Local Project to GitHub
+## Question 5: Publishing a Local Project to GitHub
 
 git remote add origin git@github.com:karthik/library-app.git
 

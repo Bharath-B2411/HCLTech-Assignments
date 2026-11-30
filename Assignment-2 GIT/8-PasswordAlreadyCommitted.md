@@ -1,4 +1,4 @@
-# Question 8: A Password Was Already Committed
+## Question 8: A Password Was Already Committed
 
 git rm --cached config.env
 

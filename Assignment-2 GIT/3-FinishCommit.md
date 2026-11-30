@@ -1,4 +1,4 @@
-# Question 3: Committing Only the Finished Work
+## Question 3: Committing Only the Finished Work
 
 git add attendance.py report.py
 

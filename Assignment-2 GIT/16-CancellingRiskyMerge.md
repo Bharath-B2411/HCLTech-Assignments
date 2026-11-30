@@ -1,4 +1,4 @@
-# Question 16: Cancelling a Risky Merge
+## Question 16: Cancelling a Risky Merge
 
 git diff --name-only --diff-filter=U
 

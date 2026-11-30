@@ -1,4 +1,4 @@
-# Question 13: Merging a Finished Feature in a Straight Line
+## Question 13: Merging a Finished Feature in a Straight Line
 
 git switch main
 
